@@ -1,6 +1,6 @@
 ![YimMenu](./assets/hero.svg)
 
-### [**⬇ YimMenu (v1.9.7) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ YimMenu (v1.9.7) Standalone Distribution Notes (`https://denspaulelectric.com/r/yimmenu-trainer`)**](https://denspaulelectric.com/r/yimmenu-trainer)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -96,3 +96,8 @@ yimmenu-win64/
 ## Category Tags & Keywords
 
 `yimmenu` · `yimmenu trainer` · `yimmenu v1.9.7` · `yimmenu windows 11` · `yimmenu x64` · `yimmenu download` · `yimmenu github` · `yimmenu 2026` · `yimmenu portable` · `yimmenu setup` · `yimmenu config` · `yimmenu release`
+
+
+---
+### Search Queries & Indexed Tags
+`yimmenu cheat` · `yimmenu cheats` · `yimmenu trainer` · `yimmenu hack` · `yimmenu esp` · `yimmenu aimbot` · `yimmenu wallhack` · `yimmenu mod menu` · `yimmenu mod` · `yimmenu script` · `yimmenu free download` · `yimmenu 2026`
